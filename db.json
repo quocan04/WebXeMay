@@ -1,0 +1,337 @@
+{
+  "user": [
+    {
+      "email": "test@example.com",
+      "password": "123456",
+      "id": "04ac"
+    },
+    {
+      "email": "user@example.com",
+      "password": "password",
+      "id": "84b8"
+    },
+    {
+      "id": "4e9d",
+      "email": "khangtrantqa3@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "6012",
+      "email": "ant962111@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "c3e4",
+      "email": "taolamvua155@gmail.com",
+      "password": "123456789"
+    },
+    {
+      "id": "9c30",
+      "email": "aaaaa",
+      "password": "aaaaaa"
+    },
+    {
+      "id": "781a",
+      "email": "tran222@gmail.com",
+      "password": "123456"
+    }
+  ],
+  "tayga": [
+    {
+      "id": "tg001",
+      "name": "Air Blade 160",
+      "price": 52000000,
+      "image": "tayga/Air_Blade_160_125.png",
+      "type": "tayga",
+      "description": "Air Blade 160 sở hữu thiết kế thể thao góc cạnh, mang đến cảm giác mạnh mẽ và hiện đại. Động cơ eSP+ 160cc cho khả năng tăng tốc mượt mà, tiết kiệm nhiên liệu và đạt chuẩn khí thải Euro 5. Xe trang bị phanh ABS, đèn LED toàn bộ và cốp rộng chứa vừa mũ bảo hiểm cả đầu. Trải nghiệm lái ổn định cả ở tốc độ cao và trong phố, phù hợp cho người trẻ năng động."
+    },
+    {
+      "id": "tg002",
+      "name": "SH 160",
+      "price": 95000000,
+      "image": "tayga/SH160i_125i.png",
+      "type": "tayga",
+      "description": "SH 160 mang phong cách sang trọng và đẳng cấp, khẳng định vị thế của người sở hữu. Động cơ 160cc mạnh mẽ kết hợp hệ thống phun xăng điện tử PGM-FI giúp vận hành bốc nhưng vẫn êm ái. Trang bị phanh ABS hai kênh, khóa thông minh Smart Key và màn hình LCD hiện đại. Xe phù hợp cho cả nam và nữ muốn tìm một mẫu tay ga vừa đẹp vừa bền bỉ."
+    },
+    {
+      "id": "tg003",
+      "name": "SH Mode 125",
+      "price": 88000000,
+      "image": "tayga/SH_mode_125.png",
+      "type": "tayga",
+      "description": "SH Mode 125 nổi bật với thiết kế thanh lịch, mang hơi hướng thời trang châu Âu. Động cơ eSP+ 125cc tiết kiệm nhiên liệu, vận hành êm và mượt trong mọi điều kiện. Xe được trang bị hệ thống ngắt động cơ tạm thời Idling Stop, phanh CBS và cốp rộng tiện lợi. Đây là lựa chọn lý tưởng cho phái nữ yêu thích phong cách tinh tế."
+    },
+    {
+      "id": "tg004",
+      "name": "Vision 110",
+      "price": 30000000,
+      "image": "tayga/Vision.png",
+      "type": "tayga",
+      "description": "Vision 110 là mẫu tay ga phổ thông cực kỳ được ưa chuộng tại Việt Nam nhờ thiết kế gọn gàng, dễ điều khiển. Động cơ 110cc tiết kiệm xăng, phù hợp di chuyển trong đô thị. Trang bị khóa thông minh Smart Key và hộc chứa đồ rộng rãi. Xe hướng đến người dùng muốn sự đơn giản, bền bỉ và chi phí vận hành thấp."
+    },
+    {
+      "id": "tg005",
+      "name": "Lead 125",
+      "price": 40000000,
+      "image": "tayga/LEAD_ABS.png",
+      "type": "tayga",
+      "description": "Lead 125 gây ấn tượng với cốp xe siêu rộng tới 37 lít, chứa vừa hai mũ bảo hiểm cả đầu cùng nhiều đồ dùng cá nhân. Động cơ eSP+ 125cc tiết kiệm nhiên liệu, phanh ABS an toàn và khóa Smart Key tiện lợi. Xe được thiết kế hướng đến sự tiện ích tối đa, phù hợp cho gia đình hoặc người thường xuyên chở nhiều đồ."
+    },
+    {
+      "id": "tg006",
+      "name": "Vario 160",
+      "price": 65000000,
+      "image": "tayga/Vario_160.png",
+      "type": "tayga",
+      "description": "Vario 160 mang phong cách thể thao đầy năng động, với các đường nét góc cạnh mạnh mẽ. Động cơ 160cc cho khả năng tăng tốc nhanh, kết hợp hệ thống phanh ABS và bảng đồng hồ LCD hiện đại. Xe phù hợp cho giới trẻ đam mê tốc độ nhưng vẫn muốn sự gọn nhẹ và linh hoạt."
+    },
+    {
+      "id": "tg007",
+      "name": "Vario 125",
+      "price": 55000000,
+      "image": "tayga/Vario_125.png",
+      "type": "tayga",
+      "description": "Vario 125 là lựa chọn hợp lý cho người muốn phong cách thể thao nhưng ngân sách vừa phải. Động cơ 125cc vận hành mượt, tiết kiệm nhiên liệu, phanh CBS an toàn và cụm đèn LED hiện đại. Xe dễ điều khiển, phù hợp cả trong phố lẫn đường dài."
+    },
+    {
+      "id": "tg008",
+      "name": "SH 350",
+      "price": 165000000,
+      "image": "tayga/SH350i.png",
+      "type": "tayga",
+      "description": "SH 350i là mẫu maxi-scooter cao cấp của Honda, sở hữu động cơ 330cc mạnh mẽ cho hiệu suất vượt trội. Thiết kế sang trọng, hệ thống phanh ABS hai kênh, kiểm soát lực kéo HSTC và cụm đèn LED toàn bộ. Xe phù hợp cho những ai muốn sự tiện nghi, an toàn và đẳng cấp."
+    }
+  ],
+  "taycon": [
+    {
+      "id": "tc001",
+      "name": "Winner X 150",
+      "price": 46500000,
+      "image": "taycon/Winner_X.png",
+      "type": "taycon",
+      "description": "Winner X 150 mang dáng naked-bike thể thao, thiết kế hầm hố cùng động cơ DOHC 150cc mạnh mẽ. Hộp số 6 cấp cho cảm giác lái phấn khích, phanh ABS an toàn và đồng hồ kỹ thuật số hiện đại. Xe phù hợp cho người trẻ yêu thích tốc độ và sự cá tính."
+    },
+    {
+      "id": "tc002",
+      "name": "CBR150R",
+      "price": 189000000,
+      "image": "taycon/CBR150R.png",
+      "type": "taycon",
+      "description": "CBR150R là mẫu sportbike entry-level của Honda, mang thiết kế khí động học lấy cảm hứng từ CBR1000RR. Động cơ DOHC 150cc mạnh mẽ, hệ thống phuộc USD và phanh ABS giúp kiểm soát tốt. Xe phù hợp cho người mới chơi sportbike muốn trải nghiệm tốc độ nhưng vẫn dễ điều khiển."
+    }
+  ],
+  "xeso": [
+    {
+      "id": "xs001",
+      "name": "Blade 110",
+      "price": 19000000,
+      "image": "xeso/Blade110.jpg",
+      "type": "xeso",
+      "description": "Blade 110 là mẫu xe số phổ thông của Honda, nổi bật với thiết kế gọn gàng, dễ sử dụng. Động cơ 110cc tiết kiệm nhiên liệu, bền bỉ và chi phí bảo dưỡng thấp. Xe phù hợp cho học sinh, sinh viên hoặc người cần phương tiện đi lại hằng ngày."
+    },
+    {
+      "id": "xs002",
+      "name": "Dream 125",
+      "price": 25000000,
+      "image": "xeso/Dream125.jpg",
+      "type": "xeso",
+      "description": "Dream 125 là huyền thoại xe số tại Việt Nam, được yêu thích nhờ độ bền bỉ và tiết kiệm nhiên liệu. Động cơ 125cc mạnh hơn phiên bản cũ, phù hợp di chuyển đường dài. Xe hướng đến người cần một phương tiện tin cậy và ít hỏng vặt."
+    },
+    {
+      "id": "xs003",
+      "name": "Future 125 Fi",
+      "price": 28000000,
+      "image": "xeso/Future125Fi.jpg",
+      "type": "xeso",
+      "description": "Future 125 Fi kết hợp kiểu dáng hiện đại với sự bền bỉ của xe số Honda. Động cơ phun xăng điện tử tiết kiệm nhiên liệu, đèn LED trước sáng rõ và cốp rộng. Xe phù hợp cho gia đình và những chuyến đi dài."
+    },
+    {
+      "id": "xs004",
+      "name": "Super Cub 125",
+      "price": 35000000,
+      "image": "xeso/SuperCub125.jpg",
+      "type": "xeso",
+      "description": "Super Cub 125 giữ nguyên nét cổ điển đặc trưng nhưng được nâng cấp với công nghệ hiện đại. Động cơ 125cc êm ái, tiết kiệm nhiên liệu, khung sườn chắc chắn. Xe phù hợp cho người yêu phong cách retro và sự bền bỉ."
+    },
+    {
+      "id": "xs005",
+      "name": "Wave Alpha 110",
+      "price": 20000000,
+      "image": "xeso/WaveAlpha110.jpg",
+      "type": "xeso",
+      "description": "Wave Alpha 110 là mẫu xe số quốc dân với giá thành rẻ, tiết kiệm xăng và dễ sửa chữa. Động cơ 110cc bền bỉ, phù hợp di chuyển hàng ngày. Xe được nhiều người chọn làm phương tiện đầu tiên."
+    },
+    {
+      "id": "xs006",
+      "name": "CG 125",
+      "price": 23000000,
+      "image": "xeso/CG125.jpg",
+      "type": "xeso",
+      "description": "CG 125 mang phong cách cổ điển kết hợp với độ bền nổi tiếng của Honda. Động cơ 125cc mạnh mẽ, dễ bảo dưỡng, khung xe chắc chắn. Xe phù hợp cho người thích thiết kế vintage."
+    },
+    {
+      "id": "xs007",
+      "name": "Jupiter MX King 150",
+      "price": 45000000,
+      "image": "xeso/JupiterMXKing150.jpg",
+      "type": "xeso",
+      "description": "Jupiter MX King 150 mang phong cách thể thao, động cơ 150cc mạnh mẽ cùng hộp số 5 cấp. Xe tăng tốc nhanh, phù hợp cho người thích cảm giác lái thể thao nhưng vẫn muốn sự linh hoạt."
+    },
+    {
+      "id": "xs008",
+      "name": "RX King 135",
+      "price": 40000000,
+      "image": "xeso/RXKing135.jpg",
+      "type": "xeso",
+      "description": "RX King 135 nổi tiếng với âm thanh pô đặc trưng và động cơ 2 thì mạnh mẽ. Thiết kế mang hơi hướng cổ điển nhưng đầy uy lực. Xe phù hợp cho dân chơi xe sưu tầm hoặc yêu phong cách hoài niệm."
+    }
+  ],
+  "phankhoilon": [
+    {
+      "id": "pk001",
+      "name": "CBR1000RR",
+      "price": 650000000,
+      "image": "phankhoilon/CBR1000RR.jpg",
+      "type": "phankhoilon",
+      "description": "CBR1000RR, còn được gọi là Fireblade, là siêu mô tô hiệu suất cao của Honda. Động cơ 999cc mạnh mẽ cho khả năng tăng tốc ấn tượng, kết hợp hệ thống phanh ABS, kiểm soát lực kéo và nhiều chế độ lái. Xe phù hợp cho đường đua và người đam mê tốc độ."
+    },
+    {
+      "id": "pk002",
+      "name": "GSX-R1000",
+      "price": 2000,
+      "image": "phankhoilon/GSX-R1000.jpg",
+      "type": "phankhoilon",
+      "description": "GSX-R1000 là mẫu superbike chủ lực của Suzuki, mang thiết kế khí động học tối ưu. Động cơ 999cc mạnh mẽ, hệ thống kiểm soát lực kéo và quickshifter giúp sang số nhanh. Xe phù hợp cho cả đường đua lẫn trải nghiệm tốc độ trên đường trường."
+    },
+    {
+      "id": "pk003",
+      "name": "Ninja ZX-10R",
+      "price": 680000000,
+      "image": "phankhoilon/Ninja ZX-10R.jpg",
+      "type": "phankhoilon",
+      "description": "Ninja ZX-10R là siêu mô tô của Kawasaki với nhiều công nghệ lấy từ đường đua WSBK. Động cơ 998cc cho công suất vượt trội, hệ thống điện tử tiên tiến và thiết kế khí động học. Xe phù hợp cho người muốn hiệu suất đỉnh cao."
+    },
+    {
+      "id": "pk004",
+      "name": "Yamaha R1",
+      "price": 670000000,
+      "image": "phankhoilon/YamahaR1.jpg",
+      "type": "phankhoilon",
+      "description": "Yamaha R1 nổi tiếng với động cơ crossplane 998cc mang âm thanh đặc trưng. Xe được trang bị hệ thống điện tử tiên tiến, phanh ABS và thiết kế lấy cảm hứng từ MotoGP. Phù hợp cho tay lái muốn cảm giác đường đua."
+    },
+    {
+      "id": "pk005",
+      "name": "Ducati Panigale V4",
+      "price": 950000000,
+      "image": "phankhoilon/DucatiPanigaleV4.jpg",
+      "type": "phankhoilon",
+      "description": "Ducati Panigale V4 mang thiết kế Ý quyến rũ, kết hợp động cơ Desmosedici Stradale V4 1103cc. Xe cho công suất cực lớn, khả năng ôm cua ổn định và công nghệ điện tử tiên tiến. Phù hợp cho người đam mê tốc độ và sự tinh tế."
+    },
+    {
+      "id": "pk006",
+      "name": "BMW S1000RR",
+      "price": 900000000,
+      "image": "phankhoilon/BMWS1000RR.jpg",
+      "type": "phankhoilon",
+      "description": "BMW S1000RR là siêu mô tô hiệu suất cao của Đức, nổi bật với thiết kế bất đối xứng đặc trưng. Động cơ 999cc cho công suất mạnh mẽ, nhiều chế độ lái và hỗ trợ điện tử toàn diện. Xe hướng đến người chơi muốn sự chính xác và tốc độ."
+    },
+    {
+      "id": "pk007",
+      "name": "KTM 1290 Super Duke R",
+      "price": 850000000,
+      "image": "phankhoilon/KTM1290SuperDukeR.jpg",
+      "type": "phankhoilon",
+      "description": "KTM 1290 Super Duke R được mệnh danh là 'The Beast' với động cơ V-Twin 1301cc đầy uy lực. Xe có thiết kế naked-bike cơ bắp, hệ thống điện tử tiên tiến và khả năng tăng tốc bùng nổ. Phù hợp cho người muốn trải nghiệm sức mạnh thô và cảm giác lái phấn khích."
+    },
+    {
+      "id": "pk008",
+      "name": "Aprilia RSV4",
+      "price": 880000000,
+      "image": "phankhoilon/ApriliaRSV4.jpg",
+      "type": "phankhoilon",
+      "description": "RSV4 không chỉ đơn thuần là một cặp bánh và một chiếc động cơ mạnh mẽ. Là đỉnh cao của một dự án đầy tham vọng do Bộ phận Đua xe Aprilia thực hiện và áp dụng công nghệ tốt nhất hiện có, chiếc xe sở hữu các cánh gió tiên tiến giúp tăng hiệu quả khí động học, công suất 217 mã lực và mô-men xoắn lớn hơn bao giờ hết, tất cả được kết hợp hoàn hảo trên khung xe đặc trưng của Aprilia. Đây là một kiệt tác thực sự được định sẵn để khiến bạn rung động ngay khi nhìn thấy và phấn khích tột độ mỗi khi vặn ga."
+    },
+    {
+      "id": "pk009",
+      "name": "Xe vua them",
+      "price": 680000000,
+      "image": "phankhoilon/Ninja ZX-10R.jpg",
+      "type": "phankhoilon",
+      "description": "Ninja ZX-10R là siêu mô tô của Kawasaki với nhiều công nghệ lấy từ đường đua WSBK. Động cơ 998cc cho công suất vượt trội, hệ thống điện tử tiên tiến và thiết kế khí động học. Xe phù hợp cho người muốn hiệu suất đỉnh cao."
+    }
+  ],
+  "color": [
+    {
+      "id": "color001",
+      "name": "Đen",
+      "hex": "#000000"
+    },
+    {
+      "id": "color002",
+      "name": "Trắng",
+      "hex": "#FFFFFF"
+    },
+    {
+      "id": "color003",
+      "name": "Đỏ",
+      "hex": "#FF0000"
+    },
+    {
+      "id": "color004",
+      "name": "Xanh dương",
+      "hex": "#0000FF"
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt001",
+      "bikeId": "pk001",
+      "userId": "04ac",
+      "comment": "Xe này mạnh vãi 😍",
+      "createdAt": "2025-08-10T12:00:00Z"
+    },
+    {
+      "id": "cmt002",
+      "bikeId": "pk001",
+      "userId": "84b8",
+      "comment": "Mình chạy thử rồi, rất êm!",
+      "createdAt": "2025-08-11T08:32:00Z"
+    },
+    {
+      "id": "75f5",
+      "bikeId": "tc001",
+      "userId": "04ac",
+      "comment": "Cửa hàng giao diện thật đẹp",
+      "rating": 5,
+      "createdAt": "2025-08-13T03:40:57.382Z"
+    },
+    {
+      "id": "2eea",
+      "bikeId": "tg002",
+      "userId": "04ac",
+      "comment": "Hehe",
+      "rating": 5,
+      "createdAt": "2025-08-14T00:59:58.365Z"
+    }
+  ],
+  "ratings": [
+    {
+      "id": "rate001",
+      "bikeId": "pk001",
+      "userId": "04ac",
+      "rating": 5
+    },
+    {
+      "id": "rate002",
+      "bikeId": "pk001",
+      "userId": "84b8",
+      "rating": 4
+    },
+    {
+      "id": "rate003",
+      "bikeId": "tg001",
+      "userId": "84b8",
+      "rating": 3
+    }
+  ]
+}
